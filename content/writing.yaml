@@ -37,3 +37,9 @@ items:
     description: A framework for AI builders to evaluate data privacy, misuse and human accountability
     icon: file-text
     post: bridges
+
+ - title: Mentoring 101
+   date: 2025-06-25
+   description: Things you shouldn’t do as a Coach
+   icon: handshake
+   url: https://medium.com/writeabyte/mentoring-101-1c3855a6f111
