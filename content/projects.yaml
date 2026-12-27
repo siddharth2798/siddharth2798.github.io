@@ -13,6 +13,17 @@ tabs:
     icon: pin
     items:
 
+
+      - title: Kochi Metro Simulator
+        description: Unofficial 3D browser-based Kochi Metro Blue Line driving simulator
+        icon: train
+        tags: [Train, Simulator, Open Source]
+        links:
+          - label: Live demo
+            url: https://kochi-metro.siddharthshiv2798.workers.dev
+          - label: Source
+            url: https://github.com/siddharth2798/kochi-metro-sim
+
       - title: Libresim
         description: A free and open source flight simulator for Linux, Windows, and MacOS.
         icon: plane
