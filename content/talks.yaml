@@ -5,6 +5,15 @@
 #     image_alt: Me presenting at PuneFOSS 4.0     ← optional description for screen readers
 
 items:
+
+  - title: The Open Source Ecosystem
+    date: 2026-12-20
+    meta: Indic Wikimedia Mini Hackathon 2026 · Kochi
+    icon: mic
+    links:
+      - label: Slides
+        url: https://github.com/siddharth2798/Talks/blob/main/[IMDUG]%20The%20Open%20Source%20Ecosystem.pdf
+
   - title: FOSS United Foundation (Introduction)
     date: 2026-10-31
     meta: MumbaiFOSS 2026 · IIT Bombay
