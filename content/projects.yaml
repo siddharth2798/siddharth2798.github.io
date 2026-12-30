@@ -20,7 +20,7 @@ tabs:
         tags: [Train, Simulator, Open Source]
         links:
           - label: Live demo
-            url: https://kochi-metro.siddharthshiv2798.workers.dev
+            url: https://kuruk.am/train
           - label: Source
             url: https://github.com/siddharth2798/kochi-metro-sim
 
